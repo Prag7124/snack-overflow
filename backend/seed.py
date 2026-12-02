@@ -9,13 +9,13 @@ pwd_context = CryptContext(schemes=["bcrypt"], deprecated="auto")
 
 DEMO_USERS = [
     {
-        "name": "Priya Admin",
+        "name": "Priya",
         "email": "admin@snackoverflow.dev",
         "password": "admin123",
         "role": "admin",
     },
     {
-        "name": "Arjun Member",
+        "name": "Arjun",
         "email": "member@snackoverflow.dev",
         "password": "member123",
         "role": "member",
